@@ -1,6 +1,6 @@
 name: APNs proxy group
 desc: 添加苹果推送服务策略组（全自动fallback，DIRECT兜底）
-proxy-groups:
+proxy-groups: #!append
   - name: 'APNs'
     type: 'fallback'
     proxies:
