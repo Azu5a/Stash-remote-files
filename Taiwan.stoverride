@@ -1,0 +1,10 @@
+name: Taiwan proxy group
+desc: 添加台湾策略组
+proxy-groups:
+  - name: 'Taiwan'
+    type: 'select'
+    icon: 'https://raw.githubusercontent.com/HotKids/Rules/master/Quantumult/X/Images/Flags/TW.png'
+    include-all: true
+    filter: '(?i)(台湾|TW|Taiwan)'
+rules:
+  - 'GEOSITE,tiktok,Taiwan'
