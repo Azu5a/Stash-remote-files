@@ -1,6 +1,6 @@
 name: Taiwan proxy group
 desc: 添加台湾策略组
-proxy-groups:
+proxy-groups: #!append
   - name: 'Taiwan'
     type: 'select'
     icon: 'https://raw.githubusercontent.com/HotKids/Rules/master/Quantumult/X/Images/Flags/TW.png'
