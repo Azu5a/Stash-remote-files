@@ -1,0 +1,9 @@
+name: Gemini proxy group
+desc: 添加Gemini策略组
+proxy-groups:
+  - name: 'Gemini'
+    type: 'select'
+    icon: 'https://unpkg.com/@lobehub/icons-static-png@latest/light/gemini-color.png'
+    include-all: true
+rules:
+  - 'GEOSITE,google-gemini,Gemini'
